@@ -14,8 +14,14 @@ Unlike meeting translation tools that force an external AI bot into your partici
 ## Setup & Language Guides
 - [Windows Virtual Microphone Setup (VB-CABLE)](guides/vb-cable-windows-setup.md) — Also on web: [VB-CABLE Guide](https://veyratalk.com/guides/virtual-microphone-vb-cable-setup)
 - [macOS Virtual Microphone Setup (BlackHole 2ch)](guides/blackhole-macos-setup.md)
+- [Zoom Live Voice Translator Without Meeting Bots](guides/zoom-voice-translator-no-bot.md) — Also on web: [Zoom Voice Translator](https://veyratalk.com/zoom-live-voice-translator)
 - [Translating VooV / Tencent Meeting Without Host Permissions or Bots](guides/voov-tencent-meeting-no-bot.md)
 - [Traductor de Inglés a Español con Micrófono Virtual para Zoom y Meet (ES)](guides/traductor-zoom-meet-microfono-virtual-es.md) — Also on web: [VeyraTalk Español](https://veyratalk.com/es)
+- [Cách dịch giọng nói trực tiếp trên Zoom & Google Meet bằng tiếng Việt (VI)](guides/dich-cuoc-hop-zoom-google-meet-vi.md) — Also on web: [Hướng dẫn không cần bot](https://veyratalk.com/vi/huong-dan/dich-cuoc-hop-khong-can-bot)
+
+## Video Walkthroughs
+- [Real-Time Zoom Voice Translator With Zero Meeting Bots (EN)](https://youtu.be/5KCP904KrxU)
+- [Traductor de voz en vivo para Zoom y Google Meet (ES)](https://youtu.be/9U1ZfYWOg4Y)
 
 ## Official Links
 - **Homepage (EN):** https://veyratalk.com/
@@ -23,3 +29,5 @@ Unlike meeting translation tools that force an external AI bot into your partici
 - **Español:** https://veyratalk.com/es
 - **All Solutions:** https://veyratalk.com/solutions
 - **Why Zero Bots:** https://veyratalk.com/guides/translate-meetings-without-bot
+- **Crunchbase:** https://www.crunchbase.com/organization/veyratalk
+- **SaaSHub (Verified):** https://www.saashub.com/veyratalk
