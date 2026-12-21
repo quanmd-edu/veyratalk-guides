@@ -21,6 +21,7 @@ Unlike meeting translation tools that force an external AI bot into your partici
 
 ## Video Walkthroughs
 - [Real-Time Zoom Voice Translator With Zero Meeting Bots (EN)](https://youtu.be/5KCP904KrxU)
+- [Cách dịch giọng nói trực tiếp trên Zoom không cần Bot (VI)](https://youtu.be/ZuUgVocYznM)
 - [Traductor de voz en vivo para Zoom y Google Meet (ES)](https://youtu.be/9U1ZfYWOg4Y)
 
 ## Official Links
